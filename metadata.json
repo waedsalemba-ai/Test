@@ -1,0 +1,6 @@
+{
+  "name": "Omnitest — Unified AI-Native Testing Platform",
+  "description": "Unified AI-native testing platform accepting live URLs, binaries, source code, and containers to automatically discover and correlate bugs across testing layers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
